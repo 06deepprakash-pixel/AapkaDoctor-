@@ -1,0 +1,400 @@
+{
+  "patients": [],
+  "consultations": [],
+  "resetTokens": [],
+  "vitals": [],
+  "secondaryOpinions": [],
+  "slots": [
+    {
+      "id": "slot-1-9-doc-1",
+      "startTime": "2026-03-17T09:00:00.000Z",
+      "endTime": "2026-03-17T10:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-1-10-doc-1",
+      "startTime": "2026-03-17T10:00:00.000Z",
+      "endTime": "2026-03-17T11:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-1-11-doc-1",
+      "startTime": "2026-03-17T11:00:00.000Z",
+      "endTime": "2026-03-17T12:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-1-12-doc-2",
+      "startTime": "2026-03-17T12:00:00.000Z",
+      "endTime": "2026-03-17T13:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-1-13-doc-1",
+      "startTime": "2026-03-17T13:00:00.000Z",
+      "endTime": "2026-03-17T14:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-1-14-doc-1",
+      "startTime": "2026-03-17T14:00:00.000Z",
+      "endTime": "2026-03-17T15:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-1-15-doc-1",
+      "startTime": "2026-03-17T15:00:00.000Z",
+      "endTime": "2026-03-17T16:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-1-16-doc-1",
+      "startTime": "2026-03-17T16:00:00.000Z",
+      "endTime": "2026-03-17T17:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-1-17-doc-3",
+      "startTime": "2026-03-17T17:00:00.000Z",
+      "endTime": "2026-03-17T18:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Emily Williams",
+      "doctorId": "doc-3"
+    },
+    {
+      "id": "slot-2-9-doc-2",
+      "startTime": "2026-03-18T09:00:00.000Z",
+      "endTime": "2026-03-18T10:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-2-10-doc-2",
+      "startTime": "2026-03-18T10:00:00.000Z",
+      "endTime": "2026-03-18T11:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-2-11-doc-2",
+      "startTime": "2026-03-18T11:00:00.000Z",
+      "endTime": "2026-03-18T12:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-2-12-doc-1",
+      "startTime": "2026-03-18T12:00:00.000Z",
+      "endTime": "2026-03-18T13:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-2-13-doc-3",
+      "startTime": "2026-03-18T13:00:00.000Z",
+      "endTime": "2026-03-18T14:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Emily Williams",
+      "doctorId": "doc-3"
+    },
+    {
+      "id": "slot-2-14-doc-3",
+      "startTime": "2026-03-18T14:00:00.000Z",
+      "endTime": "2026-03-18T15:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Emily Williams",
+      "doctorId": "doc-3"
+    },
+    {
+      "id": "slot-2-15-doc-1",
+      "startTime": "2026-03-18T15:00:00.000Z",
+      "endTime": "2026-03-18T16:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-2-16-doc-2",
+      "startTime": "2026-03-18T16:00:00.000Z",
+      "endTime": "2026-03-18T17:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-2-17-doc-2",
+      "startTime": "2026-03-18T17:00:00.000Z",
+      "endTime": "2026-03-18T18:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-3-9-doc-2",
+      "startTime": "2026-03-19T09:00:00.000Z",
+      "endTime": "2026-03-19T10:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-3-10-doc-2",
+      "startTime": "2026-03-19T10:00:00.000Z",
+      "endTime": "2026-03-19T11:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-3-11-doc-3",
+      "startTime": "2026-03-19T11:00:00.000Z",
+      "endTime": "2026-03-19T12:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Emily Williams",
+      "doctorId": "doc-3"
+    },
+    {
+      "id": "slot-3-12-doc-3",
+      "startTime": "2026-03-19T12:00:00.000Z",
+      "endTime": "2026-03-19T13:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Emily Williams",
+      "doctorId": "doc-3"
+    },
+    {
+      "id": "slot-3-13-doc-1",
+      "startTime": "2026-03-19T13:00:00.000Z",
+      "endTime": "2026-03-19T14:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-3-14-doc-1",
+      "startTime": "2026-03-19T14:00:00.000Z",
+      "endTime": "2026-03-19T15:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-3-15-doc-3",
+      "startTime": "2026-03-19T15:00:00.000Z",
+      "endTime": "2026-03-19T16:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Emily Williams",
+      "doctorId": "doc-3"
+    },
+    {
+      "id": "slot-3-16-doc-1",
+      "startTime": "2026-03-19T16:00:00.000Z",
+      "endTime": "2026-03-19T17:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-3-17-doc-2",
+      "startTime": "2026-03-19T17:00:00.000Z",
+      "endTime": "2026-03-19T18:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-4-9-doc-1",
+      "startTime": "2026-03-20T09:00:00.000Z",
+      "endTime": "2026-03-20T10:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-4-10-doc-3",
+      "startTime": "2026-03-20T10:00:00.000Z",
+      "endTime": "2026-03-20T11:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Emily Williams",
+      "doctorId": "doc-3"
+    },
+    {
+      "id": "slot-4-11-doc-3",
+      "startTime": "2026-03-20T11:00:00.000Z",
+      "endTime": "2026-03-20T12:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Emily Williams",
+      "doctorId": "doc-3"
+    },
+    {
+      "id": "slot-4-12-doc-2",
+      "startTime": "2026-03-20T12:00:00.000Z",
+      "endTime": "2026-03-20T13:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-4-13-doc-1",
+      "startTime": "2026-03-20T13:00:00.000Z",
+      "endTime": "2026-03-20T14:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-4-14-doc-3",
+      "startTime": "2026-03-20T14:00:00.000Z",
+      "endTime": "2026-03-20T15:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Emily Williams",
+      "doctorId": "doc-3"
+    },
+    {
+      "id": "slot-4-15-doc-1",
+      "startTime": "2026-03-20T15:00:00.000Z",
+      "endTime": "2026-03-20T16:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-4-16-doc-1",
+      "startTime": "2026-03-20T16:00:00.000Z",
+      "endTime": "2026-03-20T17:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-4-17-doc-2",
+      "startTime": "2026-03-20T17:00:00.000Z",
+      "endTime": "2026-03-20T18:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-5-9-doc-2",
+      "startTime": "2026-03-21T09:00:00.000Z",
+      "endTime": "2026-03-21T10:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-5-10-doc-3",
+      "startTime": "2026-03-21T10:00:00.000Z",
+      "endTime": "2026-03-21T11:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Emily Williams",
+      "doctorId": "doc-3"
+    },
+    {
+      "id": "slot-5-11-doc-1",
+      "startTime": "2026-03-21T11:00:00.000Z",
+      "endTime": "2026-03-21T12:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-5-12-doc-2",
+      "startTime": "2026-03-21T12:00:00.000Z",
+      "endTime": "2026-03-21T13:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-5-13-doc-3",
+      "startTime": "2026-03-21T13:00:00.000Z",
+      "endTime": "2026-03-21T14:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Emily Williams",
+      "doctorId": "doc-3"
+    },
+    {
+      "id": "slot-5-14-doc-1",
+      "startTime": "2026-03-21T14:00:00.000Z",
+      "endTime": "2026-03-21T15:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Sarah Smith",
+      "doctorId": "doc-1"
+    },
+    {
+      "id": "slot-5-15-doc-3",
+      "startTime": "2026-03-21T15:00:00.000Z",
+      "endTime": "2026-03-21T16:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. Emily Williams",
+      "doctorId": "doc-3"
+    },
+    {
+      "id": "slot-5-16-doc-2",
+      "startTime": "2026-03-21T16:00:00.000Z",
+      "endTime": "2026-03-21T17:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    },
+    {
+      "id": "slot-5-17-doc-2",
+      "startTime": "2026-03-21T17:00:00.000Z",
+      "endTime": "2026-03-21T18:00:00.000Z",
+      "isAvailable": true,
+      "doctorName": "Dr. James Johnson",
+      "doctorId": "doc-2"
+    }
+  ],
+  "appointments": [],
+  "doctorProfiles": [
+    {
+      "id": "doc-1",
+      "name": "Dr. Sarah Smith",
+      "specialty": "Cardiologist",
+      "bio": "Dr. Smith has over 15 years of experience in cardiovascular health. She specializes in preventive cardiology and heart failure management.",
+      "rating": 4.9,
+      "experience": "15+ Years",
+      "imageUrl": "https://picsum.photos/seed/doc1/200/200"
+    },
+    {
+      "id": "doc-2",
+      "name": "Dr. James Johnson",
+      "specialty": "Dermatologist",
+      "bio": "Expert in skin conditions, James focuses on holistic dermatological care and advanced treatment for chronic skin issues.",
+      "rating": 4.7,
+      "experience": "10+ Years",
+      "imageUrl": "https://picsum.photos/seed/doc2/200/200"
+    },
+    {
+      "id": "doc-3",
+      "name": "Dr. Emily Williams",
+      "specialty": "Pediatrician",
+      "bio": "Dr. Williams is dedicated to providing compassionate care for children of all ages, from newborns to adolescents.",
+      "rating": 4.8,
+      "experience": "12+ Years",
+      "imageUrl": "https://picsum.photos/seed/doc3/200/200"
+    }
+  ],
+  "feedback": []
+}
